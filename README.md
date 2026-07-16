@@ -14,6 +14,12 @@ I enjoy solving real-world problems through clean code and continuously improvin
 
 📧 Email: hamxan017@gmail.com
 
+## 🌐 Connect With Me
+
+- 🌍 Portfolio: https://PORTFOLIO-LINK
+- 💼 LinkedIn: https://https://www.linkedin.com/in/muhammad-hamza-nadeem-fullstack/
+- 📧 Email: hamxan017@gmail.com
+
 📍 Location: Pakistan
 
 ## 💻 Tech Stack
