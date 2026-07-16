@@ -8,9 +8,9 @@ I enjoy solving real-world problems through clean code and continuously improvin
 
 ---
 
-🌐 Portfolio: https://your-portfolio-link
+🌐 Portfolio: https://portfolio-link
 
-💼 LinkedIn: https://linkedin.com/in/your-profile
+💼 LinkedIn: https://www.linkedin.com/in/muhammad-hamza-nadeem-fullstack/
 
 📧 Email: hamxan017@gmail.com
 
