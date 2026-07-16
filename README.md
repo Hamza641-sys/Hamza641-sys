@@ -15,3 +15,9 @@ I enjoy solving real-world problems through clean code and continuously improvin
 📧 Email: hamxan017@gmail.com
 
 📍 Location: Pakistan
+
+## 💻 Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,cpp,git,github,vscode" />
+</p>
